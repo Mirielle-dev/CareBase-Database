@@ -172,8 +172,11 @@ create table Bills (
  
  insert into appointments(appointment_date, patient_id, doctor_id) values
  ('2026-12-03', 20, 2)
- 
- 
+
+-- This query displays 10 patients in an alphabetical order
+  select patient_id, full_name, gender
+  from patients order by full_name asc limit 10
+	
  -- Query to display doctors' id and full name who have medical records
  select doctors.doctor_id, doctors.full_name from doctors 
  inner join medical_records on doctors.doctor_id = medical_records.doctor_id
